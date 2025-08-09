@@ -1,0 +1,167 @@
+.tree-ul {
+  margin: 0;
+  padding-left: 0;
+  list-style-type: none;
+  height: 100%;
+}
+
+// div {
+//     align-items: center;
+// }
+.theTreeComp {
+  overflow: auto;
+}
+
+.tree-comp > .tree-view > .tree-li > .node-child {
+  display: block;
+  padding-left: 34px;
+}
+.tree-comp > .tree-view > .tree-li > .node-child > .tree-view .node-child {
+  padding-left: 51px;
+}
+.tree-item {
+  padding: 0.3em 0;
+  margin-left: 0;
+}
+
+.tree-view {
+  width: 100%;
+  height: 100%;
+}
+
+.item-contents {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.item-detail {
+  display: flex;
+  flex: 1;
+  flex-direction: row;
+}
+
+.item-prepend {
+  display: flex;
+  align-items: center;
+}
+
+.item-text {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  margin-left: 0.5em;
+}
+
+.item-edit-button {
+  display: flex;
+  align-items: center;
+  opacity: 0.6;
+  cursor: pointer;
+  margin-left: 0.4em;
+  transition: 0.15s ease-in;
+}
+.item-edit-button:hover {
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+.tree-li {
+  height: 100%;
+  position: relative;
+}
+.tree-li:not(:last-child) {
+  border-left: 1px dashed #bcbcbc;
+}
+
+.tree-li:last-child::before {
+  position: absolute;
+  content: "";
+  height: 1.95vh;
+  border-left: 1px dashed #bcbcbc;
+}
+.tree-horizontal-dashes {
+  align-self: flex-start;
+  width: 1em;
+  // border-left: 1px dashed #bcbcbc;
+
+  border-bottom: 1px dashed #bcbcbc;
+  height: 0.87em;
+  display: block;
+}
+
+// //////////////////////////
+.item-checkbox {
+  // margin-right: 0.5em;
+  margin: 0 0.5em;
+}
+.item-type {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0.5em;
+}
+// schevron
+.hide-chevron {
+  visibility: collapse;
+}
+
+.chevron-right {
+  color: gray;
+  box-sizing: border-box;
+  position: relative;
+  display: block;
+  transform: scale(var(--ggs, 1));
+  width: 22px;
+  height: 22px;
+  border: 2px solid transparent;
+  border-radius: 100px;
+  transition: 0.1s;
+}
+
+.chevron-right.rotate-90::after {
+  transform: rotateZ(45deg);
+}
+
+.chevron-right::after {
+  content: "";
+  display: block;
+  box-sizing: border-box;
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-bottom: 2px solid;
+  border-right: 2px solid;
+  transform: rotate(-45deg);
+  right: 6px;
+  top: 5px;
+}
+.item-prepend {
+  padding-top: 4px;
+}
+// item edit
+.item-edit-input {
+  width: calc(100% - 25px);
+  height: 25px;
+  padding-left: 25px;
+  border-width: 0;
+  border-color: aqua;
+  background-color: #c0e4f7;
+}
+
+.item-selected {
+  background-color: lightsalmon;
+}
+
+.displayNone {
+  display: none !important;
+}
+
+// for test
+.border1pxred {
+  border: 1px solid #ff0000;
+}
+
+.border1pxblue {
+  border: 1px solid #0000ff;
+}

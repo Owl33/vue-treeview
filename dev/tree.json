@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Rejection Emails",
+    "key": 1,
+    "type": "folder",
+    "payload": {},
+    "children": [
+      {
+        "name": "List of Rejection Emails",
+        "key": 2,
+        "type": "item",
+        "payload": {}
+      },
+      {
+        "name": "Handling Rejection Through Open-sourcing User Gukeye",
+        "key": 3,
+        "type": "item",
+        "payload": {}
+      },
+      {
+        "name": "Leet Code Tracking Sheet",
+        "key": 4,
+        "type": "folder",
+        "payload": {},
+        "children": [
+          {
+            "name": "Solved Problems (30)",
+            "type": "item",
+            "key": 5,
+            "payload": {}
+          },
+          {
+            "name": "Unsolved Problems (5000)",
+            "type": "folder",
+            "key": 6,
+            "payload": {},
+            "children": [
+              {
+                "name": "Inverting a linked list (lol)",
+                "key": 7,
+                "type": "item",
+                "payload": {}
+              },
+              {
+                "name": "Decoding hieroglyphs",
+                "key": 8,
+                "type": "item",
+                "payload": {}
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "임원",
+    "key": 15,
+    "type": "folder",
+    "payload": {},
+    "children": [
+      {
+        "name": "김아무개",
+        "key": 1155,
+        "type": "item",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "사장",
+    "key": 12,
+    "type": "folder",
+    "payload": {},
+    "children": [
+      {
+        "name": "김아무개",
+        "key": 115,
+        "type": "item",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "회사",
+    "key": 152,
+    "type": "folder",
+    "payload": {},
+    "children": [
+      {
+        "name": "김아무개",
+        "key": 13415,
+        "type": "item",
+        "payload": {}
+      }
+    ]
+  }
+]
